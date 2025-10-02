@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plano Alimentar - Emagrecimento & Massa Magra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Seu Plano Alimentar Personalizado</h1>
+    <section id="intro">
+      <p>Escolha seu objetivo para receber um plano alimentar semanal personalizado:</p>
+      <div id="objetivos">
+        <button onclick="selecionarObjetivo('emagrecimento')">Emagrecer</button>
+        <button onclick="selecionarObjetivo('massa_magra')">Ganho de Massa Magra</button>
+        <button onclick="selecionarObjetivo('massa_gordura')">Ganho de Massa de Gordura</button>
+        <button onclick="selecionarObjetivo('vegetariano')">Plano Vegetariano</button>
+        <button onclick="selecionarObjetivo('lactose')">Intolerância à Lactose</button>
+        <button onclick="selecionarObjetivo('gluten')">Intolerância ao Glúten</button>
+      </div>
+    </section>
+    <section id="plano" style="display:none;">
+      <h2 id="titulo-plano"></h2>
+      <div id="plano-semanal"></div>
+      <button onclick="voltar()">Voltar</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
